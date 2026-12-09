@@ -1,3 +1,9 @@
+export interface ImageCredit {
+  author: string;
+  license: string;
+  source: string;
+}
+
 export interface Car {
   nid: number;
   title: string;
@@ -7,6 +13,7 @@ export interface Car {
   field_steering: string;
   field_gasoline: string;
   field_image: string;
+  field_image_credit?: ImageCredit;
   field_price: number;
   field_brand: string;
   field_favorite: boolean;

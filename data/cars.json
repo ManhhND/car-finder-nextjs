@@ -7,10 +7,15 @@
     "field_capacity": 2,
     "field_steering": "Manual",
     "field_gasoline": "74L",
-    "field_image": "/cars/nissan-gt-r.svg",
+    "field_image": "/cars/nissan-gt-r.jpg",
     "field_price": 120,
     "field_brand": "nissan",
-    "field_popular": "true"
+    "field_popular": "true",
+    "field_image_credit": {
+      "author": "OSX",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg"
+    }
   },
   {
     "nid": 2,
@@ -20,10 +25,15 @@
     "field_capacity": 5,
     "field_steering": "Automatic",
     "field_gasoline": "61L",
-    "field_image": "/cars/nissan-altima.svg",
+    "field_image": "/cars/nissan-altima.jpg",
     "field_price": 55,
     "field_brand": "nissan",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "MercurySable99",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Nissan_Altima_SR,_front_left,_05-05-2025.jpg"
+    }
   },
   {
     "nid": 3,
@@ -33,10 +43,15 @@
     "field_capacity": 7,
     "field_steering": "Automatic",
     "field_gasoline": "55L",
-    "field_image": "/cars/nissan-x-trail.svg",
+    "field_image": "/cars/nissan-x-trail.jpg",
     "field_price": 70,
     "field_brand": "nissan",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_X-Trail_(T33)_1X7A7179.jpg"
+    }
   },
   {
     "nid": 4,
@@ -46,10 +61,15 @@
     "field_capacity": 5,
     "field_steering": "Automatic",
     "field_gasoline": "60L",
-    "field_image": "/cars/toyota-camry.svg",
+    "field_image": "/cars/toyota-camry.jpg",
     "field_price": 60,
     "field_brand": "toyota",
-    "field_popular": "true"
+    "field_popular": "true",
+    "field_image_credit": {
+      "author": "EurovisionNim",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Camry_(ASV70R)_Ascent_sedan_(2018-08-27)_01.jpg"
+    }
   },
   {
     "nid": 5,
@@ -59,10 +79,15 @@
     "field_capacity": 5,
     "field_steering": "Automatic",
     "field_gasoline": "55L",
-    "field_image": "/cars/toyota-rav4.svg",
+    "field_image": "/cars/toyota-rav4.jpg",
     "field_price": 72,
     "field_brand": "toyota",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof,_front_left.jpg"
+    }
   },
   {
     "nid": 6,
@@ -72,10 +97,15 @@
     "field_capacity": 4,
     "field_steering": "Manual",
     "field_gasoline": "50L",
-    "field_image": "/cars/toyota-gr86.svg",
+    "field_image": "/cars/toyota-gr86.jpg",
     "field_price": 95,
     "field_brand": "toyota",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "Elise240SX",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Toyota_GR86_Premium_in_Halo,_Front_Right,_04-10-2022.jpg"
+    }
   },
   {
     "nid": 7,
@@ -85,10 +115,15 @@
     "field_capacity": 4,
     "field_steering": "Manual",
     "field_gasoline": "61L",
-    "field_image": "/cars/ford-mustang.svg",
+    "field_image": "/cars/ford-mustang.jpg",
     "field_price": 110,
     "field_brand": "ford",
-    "field_popular": "true"
+    "field_popular": "true",
+    "field_image_credit": {
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg"
+    }
   },
   {
     "nid": 8,
@@ -98,10 +133,15 @@
     "field_capacity": 7,
     "field_steering": "Automatic",
     "field_gasoline": "68L",
-    "field_image": "/cars/ford-explorer.svg",
+    "field_image": "/cars/ford-explorer.jpg",
     "field_price": 85,
     "field_brand": "ford",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Explorer_(sixth_generation)_IMG_6063.jpg"
+    }
   },
   {
     "nid": 9,
@@ -111,10 +151,15 @@
     "field_capacity": 5,
     "field_steering": "Manual",
     "field_gasoline": "52L",
-    "field_image": "/cars/ford-focus.svg",
+    "field_image": "/cars/ford-focus.jpg",
     "field_price": 45,
     "field_brand": "ford",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Ford_Focus_ST-Line_X_1.0.jpg"
+    }
   },
   {
     "nid": 10,
@@ -124,10 +169,15 @@
     "field_capacity": 5,
     "field_steering": "Manual",
     "field_gasoline": "47L",
-    "field_image": "/cars/honda-civic.svg",
+    "field_image": "/cars/honda-civic.jpg",
     "field_price": 50,
     "field_brand": "honda",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_Civic_e-HEV_Sport_(XI)_%E2%80%93_f_30062024.jpg"
+    }
   },
   {
     "nid": 11,
@@ -137,10 +187,15 @@
     "field_capacity": 5,
     "field_steering": "Automatic",
     "field_gasoline": "57L",
-    "field_image": "/cars/honda-cr-v.svg",
+    "field_image": "/cars/honda-cr-v.jpg",
     "field_price": 68,
     "field_brand": "honda",
-    "field_popular": "true"
+    "field_popular": "true",
+    "field_image_credit": {
+      "author": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_CR-V_e-HEV_Elegance_AWD_(VI)_%E2%80%93_f_14072024.jpg"
+    }
   },
   {
     "nid": 12,
@@ -150,10 +205,15 @@
     "field_capacity": 5,
     "field_steering": "Automatic",
     "field_gasoline": "40L",
-    "field_image": "/cars/honda-jazz.svg",
+    "field_image": "/cars/honda-jazz.jpg",
     "field_price": 40,
     "field_brand": "honda",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_Jazz_Hybrid_Executive_(IV)_%E2%80%93_f_18102020.jpg"
+    }
   },
   {
     "nid": 13,
@@ -163,10 +223,15 @@
     "field_capacity": 4,
     "field_steering": "Automatic",
     "field_gasoline": "72L",
-    "field_image": "/cars/chevrolet-camaro.svg",
+    "field_image": "/cars/chevrolet-camaro.jpg",
     "field_price": 105,
     "field_brand": "chevrolet",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Camaro_2SS_6.2L_front_3.16.19.jpg"
+    }
   },
   {
     "nid": 14,
@@ -176,10 +241,15 @@
     "field_capacity": 8,
     "field_steering": "Automatic",
     "field_gasoline": "91L",
-    "field_image": "/cars/chevrolet-tahoe.svg",
+    "field_image": "/cars/chevrolet-tahoe.jpg",
     "field_price": 95,
     "field_brand": "chevrolet",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Tahoe_RST,_front_3.7.22.jpg"
+    }
   },
   {
     "nid": 15,
@@ -189,10 +259,15 @@
     "field_capacity": 5,
     "field_steering": "Automatic",
     "field_gasoline": "49L",
-    "field_image": "/cars/chevrolet-malibu.svg",
+    "field_image": "/cars/chevrolet-malibu.jpg",
     "field_price": 52,
     "field_brand": "chevrolet",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Malibu_LT_(IX,_Facelift)_%E2%80%93_f_02112024.jpg"
+    }
   },
   {
     "nid": 16,
@@ -202,10 +277,15 @@
     "field_capacity": 4,
     "field_steering": "Automatic",
     "field_gasoline": "59L",
-    "field_image": "/cars/bmw-m4.svg",
+    "field_image": "/cars/bmw-m4.jpg",
     "field_price": 150,
     "field_brand": "bmw",
-    "field_popular": "true"
+    "field_popular": "true",
+    "field_image_credit": {
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_Automatic_3.0_Front.jpg"
+    }
   },
   {
     "nid": 17,
@@ -215,10 +295,15 @@
     "field_capacity": 5,
     "field_steering": "Automatic",
     "field_gasoline": "83L",
-    "field_image": "/cars/bmw-x5.svg",
+    "field_image": "/cars/bmw-x5.jpg",
     "field_price": 130,
     "field_brand": "bmw",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_X5_M50d_Automatic_3.0.jpg"
+    }
   },
   {
     "nid": 18,
@@ -228,10 +313,15 @@
     "field_capacity": 5,
     "field_steering": "Automatic",
     "field_gasoline": "59L",
-    "field_image": "/cars/bmw-3-series.svg",
+    "field_image": "/cars/bmw-3-series.jpg",
     "field_price": 90,
     "field_brand": "bmw",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_IMG_7316_(2).jpg"
+    }
   },
   {
     "nid": 19,
@@ -241,10 +331,15 @@
     "field_capacity": 5,
     "field_steering": "Automatic",
     "field_gasoline": "66L",
-    "field_image": "/cars/mercedes-benz-c-class.svg",
+    "field_image": "/cars/mercedes-benz-c-class.jpg",
     "field_price": 100,
     "field_brand": "mercedes",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg"
+    }
   },
   {
     "nid": 20,
@@ -254,10 +349,15 @@
     "field_capacity": 5,
     "field_steering": "Automatic",
     "field_gasoline": "85L",
-    "field_image": "/cars/mercedes-benz-gle.svg",
+    "field_image": "/cars/mercedes-benz-gle.jpg",
     "field_price": 140,
     "field_brand": "mercedes",
-    "field_popular": "true"
+    "field_popular": "true",
+    "field_image_credit": {
+      "author": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLE_350_d_4MATIC_AMG_Line_(V_167)_%E2%80%93_f_18042021.jpg"
+    }
   },
   {
     "nid": 21,
@@ -267,10 +367,15 @@
     "field_capacity": 4,
     "field_steering": "Manual",
     "field_gasoline": "81L",
-    "field_image": "/cars/jeep-wrangler.svg",
+    "field_image": "/cars/jeep-wrangler.jpg",
     "field_price": 88,
     "field_brand": "jeep",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Jeep_Wrangler_Sahara_Unlimited_Multijet_2.1_Front.jpg"
+    }
   },
   {
     "nid": 22,
@@ -280,10 +385,15 @@
     "field_capacity": 5,
     "field_steering": "Automatic",
     "field_gasoline": "87L",
-    "field_image": "/cars/jeep-grand-cherokee.svg",
+    "field_image": "/cars/jeep-grand-cherokee.jpg",
     "field_price": 92,
     "field_brand": "jeep",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "Elise240SX",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Jeep_Grand_Cherokee_Summit_Reserve_4x4_in_Bright_White,_Front_Left,_01-16-2022.jpg"
+    }
   },
   {
     "nid": 23,
@@ -293,10 +403,15 @@
     "field_capacity": 5,
     "field_steering": "Automatic",
     "field_gasoline": "Electric",
-    "field_image": "/cars/tesla-model-3.svg",
+    "field_image": "/cars/tesla-model-3.jpg",
     "field_price": 80,
     "field_brand": "tesla",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Autofr%C3%BChling_Ulm_IMG_9282.jpg"
+    }
   },
   {
     "nid": 24,
@@ -306,9 +421,14 @@
     "field_capacity": 7,
     "field_steering": "Automatic",
     "field_gasoline": "Electric",
-    "field_image": "/cars/tesla-model-y.svg",
+    "field_image": "/cars/tesla-model-y.jpg",
     "field_price": 90,
     "field_brand": "tesla",
-    "field_popular": "false"
+    "field_popular": "false",
+    "field_image_credit": {
+      "author": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Premium_(Facelift)_%E2%80%93_f_05052026.jpg"
+    }
   }
 ]
