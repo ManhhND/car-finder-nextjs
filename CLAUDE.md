@@ -18,7 +18,7 @@ Next.js 14 App Router app for a car rental site, written in TypeScript and Tailw
 
 Env vars (see `.env.example`): `AUTH_SECRET` is required in production, because `lib/session.ts` throws without it. In dev it falls back to an insecure secret. `DEMO_USERNAME`/`DEMO_PASSWORD` override the demo login (`demo` / `Demo@1234`).
 
-**Data:** cars live in `data/cars.json`, images in `public/cars/*.svg`. `lib/cars.ts` (`getAllCars`, `getCarDetail`) is the only reader; its functions are async so a remote source can replace the JSON without touching callers. The root layout loads the cars once and passes them to both `Header` (for `SearchBar`) and `GlobalContextProvider` (`initialCars`). Pages do not fetch cars themselves.
+**Data:** cars live in `data/cars.json`, photos in `public/cars/*.jpg` (Wikimedia Commons; author/license in each car's `field_image_credit`, shown on the detail page as CC BY-SA requires). `lib/cars.ts` (`getAllCars`, `getCarDetail`) is the only reader; its functions are async so a remote source can replace the JSON without touching callers. The root layout loads the cars once and passes them to both `Header` (for `SearchBar`) and `GlobalContextProvider` (`initialCars`). Pages do not fetch cars themselves.
 
 **Auth** is stateless, with a signed HS256 JWT (via `jose`) in an httpOnly `session` cookie:
 

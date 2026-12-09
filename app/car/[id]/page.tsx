@@ -24,6 +24,7 @@ const CarDetail = async ({
     field_steering,
     field_gasoline,
     field_image,
+    field_image_credit,
     field_price,
     field_brand,
   } = car;
@@ -42,8 +43,26 @@ const CarDetail = async ({
             </h1>
           </div>
           <div className="car-image relative mx-auto md:w-2/3 aspect-2/1">
-            <Image src={field_image} alt={title} fill />
+            <Image
+              src={field_image}
+              alt={title}
+              fill
+              priority
+              sizes="(max-width: 768px) 100vw, 66vw"
+              className="rounded-lg object-cover shadow-lg"
+            />
           </div>
+          {field_image_credit && (
+            <a
+              href={field_image_credit.source}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-2 block text-xs text-white/70 hover:underline"
+            >
+              Photo: {field_image_credit.author} / Wikimedia Commons,{" "}
+              {field_image_credit.license}
+            </a>
+          )}
         </div>
         <div className="info text-black bg-white mb-8 py-6 px-4">
           <div className="description border-b border-gray-3 pb-6">

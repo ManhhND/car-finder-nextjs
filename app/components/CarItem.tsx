@@ -52,6 +52,7 @@ const CarItem = ({
               width={250}
               height={125}
               alt={`${title}-image`}
+              className="aspect-2/1 rounded-md object-cover"
             />
           </div>
           <div className="car-details flex flex-col md:flex-row sm:justify-between mobile:gap-4 text-gray-5 text-sm">

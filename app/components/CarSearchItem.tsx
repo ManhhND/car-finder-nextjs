@@ -30,6 +30,7 @@ const CarSearchItem = ({
               width={250}
               height={125}
               alt={`${title}-image`}
+              className="aspect-2/1 rounded-md object-cover"
             />
           </div>
           <h2 className="w-11/12 text-xl">{title}</h2>
